@@ -6,4 +6,9 @@ public interface IScanner<out T> : ISupportFactory, INotifyPropertyChanged, INot
 {
   IEnumerable<T> Scan(IScanContext context);
 }
+
+public abstract class Scanner<T> : IScanner<T>
+{
+  // ...
+}
 ```
