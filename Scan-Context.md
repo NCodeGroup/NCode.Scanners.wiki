@@ -1,5 +1,7 @@
+#### Overview
 A scan context provides the ability to specify additional options to the <code>Scan</code> method which various <code>IScanner&lt;T&gt;</code> implementations can use to alter their behavior at runtime.
 
+#### Definition
 ```cs
 public interface IScanOption
 {
@@ -11,7 +13,7 @@ public interface IScanContext : ISupportFactory
 }
 ```
 
-#### Example with Context and Option
+#### Example
 The following is a crued example of an <code>IScanOption</code> that stores a <code>TypeName</code> which is used by a custom scanner to load and return a <code>Type</code> by name.
 
 ```cs
