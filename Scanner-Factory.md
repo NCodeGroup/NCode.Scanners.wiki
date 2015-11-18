@@ -1,4 +1,4 @@
-The ```IScannerFactory``` interface itself only contains 2 members. Its purpose is to allow others to provide their own implementations of scanners by using extension methods on the ```IScannerFactory``` interface with various factory methods.
+The ```IScannerFactory``` interface itself only contains 2 members. Its purpose is to allow others to provide their own implementations of scanners by using extension methods on the ```IScannerFactory``` interface with additional factory methods.
 
 #### Definition
 ```cs
