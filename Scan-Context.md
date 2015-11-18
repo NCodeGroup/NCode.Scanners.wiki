@@ -11,7 +11,7 @@ public interface IScanContext : ISupportFactory
 }
 ```
 
-# Example with Context and Option
+#### Example with Context and Option
 The following is a crued example of an <code>IScanOption</code> that stores a <code>TypeName</code> which is used by a custom scanner to load and return a <code>Type</code> by name.
 
 ```cs
