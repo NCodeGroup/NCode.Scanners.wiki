@@ -5,7 +5,11 @@ Scanner implementations raise the ```INotifyPropertyChanged``` event when an ind
 
 #### Definition
 ```cs
-public interface IScanner<out T> : ISupportFactory, INotifyPropertyChanged, INotifyCollectionChanged, IFluentInterface
+public interface IScanner<out T> :
+  ISupportFactory,
+  INotifyPropertyChanged,
+  INotifyCollectionChanged,
+  IFluentInterface
 {
   IEnumerable<T> Scan(IScanContext context);
 }
