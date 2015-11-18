@@ -5,3 +5,4 @@
   * [Scan Context](Scan Context)
   * [Aggregate Scanner](Aggregate Scanner)
   * [Cache Scanner](Cache Scanner)
+  * [Distinct Scanner](Distinct Scanner)
