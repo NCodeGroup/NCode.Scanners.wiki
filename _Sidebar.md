@@ -4,3 +4,4 @@
   * [Scanner Factory] (Scanner Factory)
   * [Scan Context](Scan Context)
   * [Aggregate Scanner](Aggregate Scanner)
+  * [Cache Scanner](Cache Scanner)
