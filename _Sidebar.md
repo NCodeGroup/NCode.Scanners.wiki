@@ -1,4 +1,4 @@
-* [Overview](Overview)
+* [Overview](Home)
 * Reference
   * [Scanner Interface](Scanner Interface)
   * [Scanner Factory] (Scanner Factory)
