@@ -1,5 +1,3 @@
-# Scan Context
-
 A scan context provides the ability to specify additional options to the <code>Scan</code> method which various <code>IScanner&lt;T&gt;</code> implementations can use to alter their behavior at runtime.
 
 ```cs
