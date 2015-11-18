@@ -1,5 +1,4 @@
-[Home](Home)
-
-[Scanner Interface](Scanner Interface)
-
-[Scan Context](Scan Context)
+* [Home](Home)
+* Reference
+** [Scanner Interface](Scanner Interface)
+** [Scan Context](Scan Context)
