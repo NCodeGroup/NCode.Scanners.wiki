@@ -1,5 +1,6 @@
 Provides an ```IScanner<T>``` that uses ```ReflectionContext``` to customize the representation of an object using a reflection context. See the MSDN documentation about [CustomReflectionContext] for more details.
 
+#### Definition
 ```cs
 public interface IReflectionScanner<out T> : IScanner<T>, IUseParentScanner<T>
 {
