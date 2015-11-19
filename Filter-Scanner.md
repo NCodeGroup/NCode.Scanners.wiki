@@ -16,10 +16,20 @@ public interface IFilterScanner<out T> : IScanner<T>, IUseParentScanner<T>
 
 public static partial class ScannerExtensions
 {
-  public static IFilterScanner<T> Include<T>(this IScanner<T> source, Func<T, bool> predicate);
-  public static IFilterScanner<T> Include<T>(this IScanner<T> source, Func<IScanContext, T, bool> predicate);
+  public static IFilterScanner<T> Include<T>(
+    this IScanner<T> source,
+    Func<T, bool> predicate);
 
-  public static IFilterScanner<T> Exclude<T>(this IScanner<T> source, Func<T, bool> predicate);
-  public static IFilterScanner<T> Exclude<T>(this IScanner<T> source, Func<IScanContext, T, bool> predicate);
+  public static IFilterScanner<T> Include<T>(
+    this IScanner<T> source,
+    Func<IScanContext, T, bool> predicate);
+
+  public static IFilterScanner<T> Exclude<T>(
+    this IScanner<T> source,
+    Func<T, bool> predicate);
+
+  public static IFilterScanner<T> Exclude<T>(
+    this IScanner<T> source,
+    Func<IScanContext, T, bool> predicate);
 }
 ```
