@@ -1,5 +1,13 @@
 Multiple scanners are provided as ```IScanner<System.IO.FileInfo>``` that return a listing of files from various locations.
 
+#### Errors
+All of these scanners will ignore the following errors and continue scanning
+* ```UnauthorizedAccessException```
+* ```DirectoryNotFoundException```
+* ```SecurityException```
+* ```IOException```
+* Any additional ```Exception``` that is registered in the ```ITransformIgnoreException``` scan option with the ```"EnumerateFiles"``` literal.
+
 #### FilesInLocalPath
 These scanners will search for ```.DLL``` and ```.EXE``` files in the current application directory using the same probing logic as the .NET runtime.
 
