@@ -3,9 +3,9 @@ Provides an ```IScanner<T>``` that can _project_ items into another representati
 #### Purpose
 Here are a couple of examples where projections are useful
 * one-to-one
-  * from an ```AssemblyName``` to an ```Assembly```
+  * from an ```AssemblyName``` to an ```Assembly``` (i.e. load via reflection)
 * one-to-many
-  * from a ```Directory``` to it's list of ```Files```
+  * from a ```Directory``` to it's list of ```Files``` (i.e. search the file system)
   * from an ```Assembly``` to it's list of ```Types```
   * from an ```AppDomain``` to it's list of loaded ```Assemblies```
 
