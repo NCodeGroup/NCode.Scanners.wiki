@@ -1,10 +1,4 @@
-Provides an ```IScanner<T>``` that can filter items from it's parent scanner by using function delegates to include and exclude items. Note that the methods on this scanner always append additional include or exclude function predicates.
-
-#### Include
-Fluent method that adds additional function predicates to _include_ items from the parent scanner.
-
-#### Exclude
-Fluent method that adds additional function predicates to _exclude_ items from the parent scanner.
+Provides an ```IScanner<T>``` that can filter items from it's parent scanner by using function delegates to _include_ or _exclude_ items. Note that the methods on this scanner always append additional include or exclude function predicates. This means that multiple include or exclude predicates use ```OR``` logic. Also both methods return the fluent ```IFilterScanner<T>``` interface so that additional predicates may be added.
 
 #### Definition
 ```cs
