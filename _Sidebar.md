@@ -16,3 +16,5 @@
   * Reflection Scanners
     * [AppDomain Scanner](AppDomain Scanner)
     * [Attribute Scanners](Attribute Scanners (reflection))
+    * [TypeInfo Scanners](TypeInfo Scanners)
+
