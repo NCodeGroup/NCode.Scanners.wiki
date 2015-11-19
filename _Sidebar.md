@@ -13,3 +13,4 @@
     * [Cache Scanner](Cache Scanner)
   * Specialty Scanners
     * [FileInfo Scanners](FileInfo Scanners)
+    * [AppDomain Scanner](AppDomain Scanner)
