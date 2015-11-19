@@ -15,8 +15,8 @@ public interface ISupportFactory
 
 public static partial class ScannerFactory
 {
-  public static IScannerFactory Create() { /* ... */ }
-  public static IScanner<T> Empty<T>(this IScannerFactory factory) { /* ... */ }
+  public static IScannerFactory Create();
+  public static IScanner<T> Empty<T>(this IScannerFactory factory);
   // ...
 }
 ```
