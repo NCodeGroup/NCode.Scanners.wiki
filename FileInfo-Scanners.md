@@ -1,9 +1,9 @@
 Multiple scanners are provided as ```IScanner<System.IO.FileInfo>``` that return a listing of files from various locations.
 
 #### FilesInLocalPath
-This scanner will search for ```.DLL``` and ```.EXE``` files in the current application directory using the same probing logic as the .NET runtime.
+These scanners will search for ```.DLL``` and ```.EXE``` files in the current application directory using the same probing logic as the .NET runtime.
 
-The following directories are used in the search:
+The following directories are used in the search
 * ```AppDomain.BaseDirectory```
 * ```AppDomain.RelativeSearchPath``` (split into an array using the ```;``` delimiter)
 
@@ -22,10 +22,12 @@ public static partial class ScannerFactory
 ```
 
 #### FilesInDirectory
+These scanners search the specified directories for their file contents using various patterns and options.
 
 ```cs
 public static partial class ScannerFactory
 {
+  // defaults to .DLL and .EXE
   public static IScanner<FileInfo> FilesInDirectory(
     this IScannerFactory factory,
     string directory,
@@ -37,6 +39,7 @@ public static partial class ScannerFactory
     IEnumerable<string> patterns,
     SearchOption option = SearchOption.TopDirectoryOnly);
 
+  // defaults to .DLL and .EXE
   public static IScanner<FileInfo> FilesInDirectory(
     this IScannerFactory factory,
     IEnumerable<string> directories,
