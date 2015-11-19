@@ -10,6 +10,10 @@ Multiple variations for the attribute predicate are supported including inspecti
 ```cs
 public static partial class ScannerExtensions
 {
+  // all of these functions specify the following generic type constraints:
+  // where T : ICustomAttributeProvider
+  // where TAttribute : Attribute
+
   public static IFilterScanner<T> IsDefined<T>(
     this IScanner<T> source,
     Type attributeType,
