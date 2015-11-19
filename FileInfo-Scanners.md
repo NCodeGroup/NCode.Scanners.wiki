@@ -1,4 +1,4 @@
-Multiple scanners are provided as ```IScanner<System.IO.FileInfo>``` that return a listing of files from various locations. The ```FileInfo``` class was chosen as the scanner type so that results may be filtered using any of the file attributes (i.e. name, modified datetime, etc).
+Multiple scanners are provided as ```IScanner<System.IO.FileInfo>``` that return a listing of files from various locations. The ```FileInfo``` class was chosen as the scanner type so that the results may be filtered using any of the file attributes (i.e. name, modified datetime, etc).
 
 #### Errors
 All of these scanners will ignore the following errors and continue scanning
