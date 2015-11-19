@@ -1,3 +1,12 @@
+These scanners provides filters for any items that support attributes with ```ICustomAttributeProvider``` such as
+* ```Assembly```
+* ```Type```
+* ```TypeInfo```
+
+#### Predicate
+Multiple variations for the attribute predicate are supported including inspecting the attribute instance itself.
+
+#### Definition
 ```cs
 public static partial class ScannerExtensions
 {
