@@ -9,13 +9,23 @@ public interface IAggregateScanner<T> : IScanner<T>
 
 public static partial class ScannerFactory
 {
-  public static IAggregateScanner<T> Aggregate<T>(this IScannerFactory factory, params IScanner<T>[] source) { /* ... */ }
-  public static IAggregateScanner<T> Aggregate<T>(this IScannerFactory factory, IEnumerable<IScanner<T>> source) { /* ... */ }
+  public static IAggregateScanner<T> Aggregate<T>(
+    this IScannerFactory factory,
+    params IScanner<T>[] source);
+
+  public static IAggregateScanner<T> Aggregate<T>(
+    this IScannerFactory factory,
+    IEnumerable<IScanner<T>> source);
 }
 
 public static partial class ScannerExtensions
 {
-  public static IAggregateScanner<T> Aggregate<T>(this IScanner<T> source, params IScanner<T>[] scanners) { /* ... */ }
-  public static IAggregateScanner<T> Aggregate<T>(this IScanner<T> source, IEnumerable<IScanner<T>> scanners) { /* ... */ }
+  public static IAggregateScanner<T> Aggregate<T>(
+    this IScanner<T> source,
+    params IScanner<T>[] scanners);
+
+  public static IAggregateScanner<T> Aggregate<T>(
+    this IScanner<T> source,
+    IEnumerable<IScanner<T>> scanners);
 }
 ```
