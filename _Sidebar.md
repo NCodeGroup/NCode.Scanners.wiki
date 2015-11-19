@@ -15,6 +15,6 @@
     * [FileInfo Scanners](FileInfo Scanners)
   * Reflection Scanners
     * [AppDomain Scanner](AppDomain Scanner)
-    * [Attribute Scanners](Attribute Scanners (reflection))
+    * [Attribute Scanners](Attribute Scanners)
     * [TypeInfo Scanners](TypeInfo Scanners)
 
