@@ -26,7 +26,7 @@ public class ExampleScanner : Scanner<Type>
   {
     var typeName = context.Options.Find<ExampleOption>().TypeName
     // ...
-    return Type.GetType(typeName);
+    return new[] { Type.GetType(typeName); }
   }
 }
 public static class Program
