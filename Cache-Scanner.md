@@ -9,6 +9,7 @@ public interface ICacheScanner<out T> : IScanner<T>, IUseParentScanner<T>
 
 public static partial class ScannerExtensions
 {
-  public static ICacheScanner<T> Cache<T>(this IScanner<T> source) { /* ... */ }
+  public static ICacheScanner<T> Cache<T>(
+    this IScanner<T> source);
 }
 ```
