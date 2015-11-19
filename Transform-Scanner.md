@@ -1,5 +1,11 @@
 Provides an ```IScanner<T>``` that can _project_ items into another representation using a function delegate. Both _one-to-one_ and _one-to-many_ projections are supported.
 
+#### Purpose
+Here are a couple of examples where projections are useful
+* from a Directory to it's list of Files
+* from an Assembly to it's list of Types
+* from an AppDomain to it's list of loaded Assemblies
+
 #### Definition
 ```cs
 public interface ITransformScanner<out TIn, out TOut> :
