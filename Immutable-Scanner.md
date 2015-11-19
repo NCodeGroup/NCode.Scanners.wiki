@@ -4,12 +4,19 @@ Provides an ```IScanner<T>``` that returns a fixed collection of items. This sca
 ```cs
 public static partial class ScannerFactory
 {
-  public static IScanner<T> Empty<T>(this IScannerFactory factory) { /* ... */ }
+  public static IScanner<T> Empty<T>(
+    this IScannerFactory factory);
 
-  public static IScanner<T> Immutable<T>(this IScannerFactory factory, params T[] source) { /* ... */ }
+  public static IScanner<T> Immutable<T>(
+    this IScannerFactory factory,
+    params T[] source);
 
-  public static IScanner<T> Immutable<T>(this IScannerFactory factory, IEnumerable<T> source) { /* ... */ }
+  public static IScanner<T> Immutable<T>(
+    this IScannerFactory factory,
+    IEnumerable<T> source);
 
-  public static IScanner<T> AsScanner<T>(this IEnumerable<T> source, IScannerFactory factory) { /* ... */ }
+  public static IScanner<T> AsScanner<T>(
+    this IEnumerable<T> source,
+    IScannerFactory factory);
 }
 ```
