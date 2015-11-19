@@ -6,4 +6,5 @@
   * [Immutable Scanner](Immutable Scanner)
   * [Aggregate Scanner](Aggregate Scanner)
   * [Distinct Scanner](Distinct Scanner)
+  * [Filter Scanner](Filter Scanner)
   * [Cache Scanner](Cache Scanner)
