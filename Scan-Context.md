@@ -36,7 +36,10 @@ public static class Program
     var factory = ScannerFactory.Create();
     var context = factory.CreateContext();
 
-    var option = new ExampleOption { TypeName = typeof(Program).AssemblyQualifiedName };
+    var option = new ExampleOption
+    {
+      TypeName = typeof(Program).AssemblyQualifiedName
+    };
     context.Options.Add(option);
 
     var scanner = new ExampleScanner();
