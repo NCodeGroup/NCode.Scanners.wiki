@@ -2,9 +2,12 @@ Provides an ```IScanner<T>``` that can _project_ items into another representati
 
 #### Purpose
 Here are a couple of examples where projections are useful
-* from a Directory to it's list of Files
-* from an Assembly to it's list of Types
-* from an AppDomain to it's list of loaded Assemblies
+* one-to-one
+  * from an ```AssemblyName``` to an ```Assembly```
+* one-to-many
+  * from a ```Directory``` to it's list of ```Files```
+  * from an ```Assembly``` to it's list of ```Types```
+  * from an ```AppDomain``` to it's list of loaded ```Assemblies```
 
 #### Definition
 ```cs
