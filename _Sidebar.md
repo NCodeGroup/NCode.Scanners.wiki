@@ -5,6 +5,7 @@
   * [Scan Context](Scan Context)
   * [Immutable Scanner](Immutable Scanner)
   * [Aggregate Scanner](Aggregate Scanner)
+  * [Observable Scanner](Observable Scanner)
   * [Distinct Scanner](Distinct Scanner)
   * [Filter Scanner](Filter Scanner)
   * [Cache Scanner](Cache Scanner)
