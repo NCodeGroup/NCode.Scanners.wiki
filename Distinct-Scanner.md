@@ -8,7 +8,11 @@ public interface IDistinctScanner<T> : IScanner<T>, IUseParentScanner<T>
 
 public static partial class ScannerExtensions
 {
-  public static IDistinctScanner<T> Distinct<T>(this IScanner<T> source) { /* ... */ }
-  public static IDistinctScanner<T> Distinct<T>(this IScanner<T> source, IEqualityComparer<T> comparer) { /* ... */ }
+  public static IDistinctScanner<T> Distinct<T>(
+    this IScanner<T> source);
+
+  public static IDistinctScanner<T> Distinct<T>(
+    this IScanner<T> source,
+    IEqualityComparer<T> comparer);
 }
 ```
