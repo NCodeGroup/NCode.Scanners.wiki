@@ -1,6 +1,6 @@
 The `NCode.Scanners.Reflection` library provides additional scanners for `NCode.Scanners` that use `Reflection` to inspect assemblies and types which causes them to the loaded into the current `AppDomain`.
 
-Scanner Method   | Input        | Output       | Notes
+Method           | Input        | Output       | Notes
 -----------------|--------------|--------------| -----
 GetAssemblyName  | FileInfo     | AssemblyName | Uses `FileInfo.FullName` without loading the assembly into the current AppDomain.
 LoadAssembly     | AssemblyName | Assembly     | Causes the assembly to load into the current AppDomain.
