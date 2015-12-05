@@ -1,4 +1,4 @@
-The `NCode.Scanners.Reflection` library provides additional scanners for `NCode.Scanners` that use `Reflection` to inspect assemblies and types which causes them to the loaded into the current `AppDomain`.
+The `NCode.Scanners.Reflection` library provides additional scanners for `NCode.Scanners` that use `System.Reflection` to inspect assemblies and types which causes them to the loaded into the current `AppDomain`.
 
 #### Scanners
 
