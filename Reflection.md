@@ -2,7 +2,7 @@ The `NCode.Scanners.Reflection` library provides additional scanners for `NCode.
 
 #### Scanners
 
-The following scanner extension methods use the `System.Reflection` namespace in order to return their corresponding scanner.
+The following scanner extension methods use the `System.Reflection` namespace to transform their input into the specified output.
 
 Method           | Input        | Output       | Notes
 -----------------|--------------|--------------| -----
